@@ -1,0 +1,300 @@
+body {
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+    background: #5a5454;
+    margin: 0;
+    padding: 20px;
+
+}
+.molde {
+    background: #51984c;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 100%;
+    border: #16c00a 5px solid;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 36px;
+    border: #222922 5px solid;
+    background-color: #fff;
+    color: rgb(0, 3, 4);  
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    margin: auto; 
+    width: fit-content;
+    
+
+}
+
+.opciones {
+    margin-top: 20px;  
+}
+
+
+.add {
+    margin: 10px;
+    padding-top: 5px;
+    
+    
+}
+.add input {
+
+    padding: 10px;
+    font-size: 16px;
+    border: #222922 2px solid;
+    text-align: center;
+    border-radius: 5px;
+    width: 350px;
+}
+.add button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: #222922 2px solid;
+    border-radius: 5px;
+    background: #3c7596;
+    color: white;
+    cursor: pointer;
+}
+.add button:hover {
+    background: #7db2d8;
+}
+
+
+.cantidadp {
+    margin: 10px;
+    padding: 10px;
+  
+}
+
+
+.cantidadp input {
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    border: #222922 2px solid;
+    border-radius: 5px;
+    width: 170px;
+}
+
+.cantidadp button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: #222922 2px solid;
+    border-radius: 5px;
+    background: #f0a500;
+    color: white;
+    cursor: pointer;
+}
+.cantidadp button:hover {
+    background: #f7c873;
+}
+
+.result {
+    margin-top: 40px;
+}
+
+.result button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: #222922 2px solid;
+    border-radius: 5px;
+    background: #16c00a;
+    color: white;
+    cursor: pointer;
+
+
+
+
+}
+
+.result button:hover {
+    background: #76bd8a;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 50px;
+}
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.card {
+    background: white;
+    position: relative;
+    padding: 20px;
+    width: 45%;
+    min-height: 400px;
+    border: #222922 5px solid;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.votos {
+    font-size: 5px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.reset {
+    margin-top: 20px;
+    background: red;
+    color: white;
+    border: #222922 2px solid;
+    border-radius: 5px;
+}
+
+
+.card input {
+    width: 70px;
+    padding: 10px;
+    font-size: 16px;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #030202;
+    border-radius: 5px;
+    margin: 0 auto;
+    text-align: center;
+   
+}
+.card .nombrecandidato {
+    margin-bottom: 20px;
+    background: #ffffff;
+    padding: 10px;
+    display: flex ;
+    min-height: 180px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    border-radius: 8px;
+    border: #222922 3px solid;
+    
+}  
+
+.cantidaddepropuestas button {
+    background: #f0a500;
+    color: white;
+    border: #222922 2px solid;
+    padding: 12px;
+    display: inline-block;
+    margin: 0 10px;
+    border-radius: 8px;
+    width: 150px;
+    cursor: pointer;
+    margin-top: 15px;
+    
+    
+}.cantidaddepropuestas button:hover {
+    background: #f7c873;
+}
+
+.card h2 {
+    font-size: 34px;
+    text-transform: uppercase;
+    text-align: center;
+    align-items: center;
+    
+}
+
+
+.card .eliminar-btn {
+    background: #e12323;
+    color: rgb(250, 250, 250);
+    border: #222922 2px solid;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    font-size: 12px;
+    position: absolute;
+    top: 1px;
+    right: 8px;
+    padding: 10px;
+    text-align: center;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.card .eliminar-btn:hover {
+    background: #e15656;
+    color: white;
+   
+}
+
+
+.card button {
+    background: #3c7596;
+    color: white;
+    border: #222922 2px solid;
+    padding: 12px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    width: 17%;
+    cursor: pointer;
+    margin-top: 15px;
+    
+    
+}
+.card button:hover {
+    background: #7db2d8;
+}
+
+
+.reset:hover {
+    background: #ff4c4c;
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cerrar {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+
+
+

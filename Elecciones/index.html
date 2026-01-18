@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Votos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🗳️ Contador de Votos 🗳️</h1>
+
+    <div class="add">
+        <input type="text" id="nombreCandidato" placeholder="Nombre del candidato">
+        <button onclick="agregarCandidato()">Agregar</button>
+    </div>
+
+    <div id="listaCandidatos" class="container"></div>
+
+    <h2 id="resultado"></h2>
+    <h2 id="totalVotos"></h2>
+
+    <button class="reset" onclick="reiniciar()">Reiniciar Votos</button>
+
+    
+    <button onclick="abrirTop7()">🏅 Ver Top 8</button>
+
+    
+    <div id="modalTop7" class="modal">
+        <div class="modal-content">
+            <!-- <span class="cerrar" onclick="cerrarTop7()">&times;</span>   -->
+            <div id="contenidoTop7"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

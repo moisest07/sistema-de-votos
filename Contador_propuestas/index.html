@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Votos</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="molde">
+    <h1>🗳️ Contador de Votos 🗳️</h1>
+
+    <div id="opciones" class="opciones">
+
+         <div class="add">
+            <input type="text" id="nombrePropuesta" placeholder="Ingrese la propuesta a votar">
+            <button onclick="agregarCandidato()">Agregar</button>
+        </div>
+
+        <div class="cantidadp">
+            <input type="number" id="cantidadp" placeholder="Cantidad de personas" min="0">
+            <button onclick="quoromNecesario()">Agregar</button>
+        </div>
+
+        <div class="cantidaddepropuestas">
+            <button onclick="setPropuestas(2)">2 Propuestas</button>
+            <button onclick="setPropuestas(3)">3 Propuestas</button>
+        </div>
+             
+       
+        
+
+    </div>
+
+
+
+    
+
+    <div id="listaCandidatos" class="container"></div>
+
+       
+        <h2 id="totalVotos"></h2>
+    
+
+    <div class="result">
+        <button onclick="abrirTop()">Ver Resultado</button>
+    </div>
+
+
+    <button class="reset" onclick="reiniciar()">Reiniciar Votos</button>
+    
+   
+
+    <script src="index1.js"></script>
+
+    </div>
+</body>
+</html>
