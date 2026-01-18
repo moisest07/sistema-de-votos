@@ -5,7 +5,7 @@ let maxPropuestas = 0;
 function agregarCandidato() {
 
     const nombre = document.getElementById("nombrePropuesta").value.trim()
-   if (maxPropuestas === 0) {
+    if (maxPropuestas === 0) {
         alert("Selecciona primero la cantidad de propuestas.");
         return;
     }
@@ -15,12 +15,12 @@ function agregarCandidato() {
         mostrarCandidatos();
     } else {
         alert("Ya se alcanzó el máximo de propuestas.");
-    } 
-    
+    }
+
 }
 function setPropuestas(cantidad) {
     maxPropuestas = cantidad;
-    candidatos = []; 
+    candidatos = [];
     alert(`Máximo de propuestas permitido: ${cantidad}`);
 }
 
@@ -39,13 +39,13 @@ function asignarVotos(index) {
 }
 
 
-function quorum(votos,ganador) {
+function quorum(votos, ganador) {
     const inputCantidad = document.getElementById("cantidadp");
     const cantidadPersonas = parseInt(inputCantidad.value);
     const quorumNecesario = Math.ceil(cantidadPersonas / 2);
 
 
-   let mensajeGanador = "";
+    let mensajeGanador = "";
 
     if (quorumNecesario + 1 > votos) {
         mensajeGanador = "❌ No hubo ganador (faltaron votos para alcanzar el quórum)";
@@ -67,7 +67,7 @@ function abrirTop() {
     const ganador = top[0]?.nombre;
     const mensajeGanador = quorum(total, ganador);
 
-let contenido = `
+    let contenido = `
 <html>
 <head>
     <title>Propuesta</title>
@@ -153,15 +153,15 @@ let contenido = `
     <div class="caja1">
 `;
 
-if (top.length === 0) {
-    contenido += `<h2>No hay datos</h2>`;
-} else {
-    top.forEach(c => {
-        contenido += `<h2>${c.nombre} = ${c.votos}</h2>`;
-    });
-}
+    if (top.length === 0) {
+        contenido += `<h2>No hay datos</h2>`;
+    } else {
+        top.forEach(c => {
+            contenido += `<h2>${c.nombre} = ${c.votos}</h2>`;
+        });
+    }
 
-contenido += `
+    contenido += `
        
     </div>
 
@@ -176,13 +176,13 @@ contenido += `
 </html>
 `;
 
-const nuevaVentana = window.open(
-    "",
-    "Resultados",
-    `popup=yes,width=${screen.width},height=${screen.height},left=${screen.width},top=0`
-);
-nuevaVentana.document.write(contenido);
-nuevaVentana.document.close();
+    const nuevaVentana = window.open(
+        "",
+        "Resultados",
+        `popup=yes,width=${screen.width},height=${screen.height},left=${screen.width},top=0`
+    );
+    nuevaVentana.document.write(contenido);
+    nuevaVentana.document.close();
 
 }
 
@@ -202,7 +202,7 @@ function mostrarCandidatos() {
     candidatos.forEach((c, index) => {
 
         contenedor.innerHTML += `
-            <div class="card">
+            <div class="card col-sm-12 col-md-6 col-lg-4">
             <button class="eliminar-btn" onclick="eliminarCandidato(${index})">X</button>
                <div class="nombrecandidato"> 
                   <h2>${c.nombre}</h2>
@@ -221,8 +221,8 @@ function mostrarCandidatos() {
             </div>
             
         `;
-        
-    
+
+
     });
 
     mostrarGanador();
@@ -231,6 +231,8 @@ function mostrarCandidatos() {
 
 function mostrarGanador() {
     const resultado = document.getElementById("resultado");
+
+    if (!resultado) return;
 
     if (candidatos.length === 0) {
         resultado.textContent = "";
